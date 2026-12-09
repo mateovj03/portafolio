@@ -2096,6 +2096,24 @@ body {
 .about-section-title{margin-bottom:28px}.about-section-title h2{margin:0;color:#3b2865;font-family:var(--serif);font-weight:500;letter-spacing:-.04em}
 .about-section-title{width:100vw;margin-left:calc(50% - 50vw);padding-left:max(40px,calc((100% - 1660px)/2))}.about-title{align-self:start;padding-top:20px}
 @media(max-width:560px){.about-section-title{width:auto;margin-left:0;padding-left:0}.about-title{padding-top:0}}
+.skills-heading,.skills-heading h2{ text-align:left }
+@media(max-width:560px){.about-section-title{width:100vw;margin-left:calc(50% - 50vw);padding-left:24px}.skills{padding-left:24px;padding-right:24px}.skills-heading{padding-left:0}}
+
+
+:root {
+  --section-edge: max(40px, calc((100vw - 1660px) / 2));
+}
+
+@media(min-width:561px) {
+  .about-section-title {
+    padding-left: var(--section-edge);
+  }
+
+  .skills {
+    padding-left: var(--section-edge);
+    padding-right: var(--section-edge);
+  }
+}
 
 .eyebrow,
 .text-link,
